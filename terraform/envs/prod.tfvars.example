@@ -1,0 +1,18 @@
+# terraform workspace select prod
+# terraform plan -var-file=envs/prod.tfvars
+# Promotion of the ETL script is a separate Python step (dist/prod). This file
+# only names the prod Terraform workspace. CI never applies it.
+
+aws_region   = "us-east-1"
+project_name = "de-devops"
+environment  = "prod"
+bucket_name  = ""
+
+enable_s3               = false
+enable_glue             = false
+enable_glue_crawler     = false
+enable_iam_deploy_role  = false
+enable_github_oidc      = false
+
+github_org  = ""
+github_repo = ""

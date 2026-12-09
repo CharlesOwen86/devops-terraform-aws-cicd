@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  lint-test:
+    name: ruff + pytest + scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+      - name: Ruff
+        run: ruff check .
+      - name: Pytest
+        run: pytest
+        env:
+          AWS_ACCESS_KEY_ID: testing
+          AWS_SECRET_ACCESS_KEY: testing
+          AWS_DEFAULT_REGION: us-east-1
+          AWS_REGION: us-east-1
+      - name: Secret scan
+        run: python -m etl scan
+      - name: Promote ETL (dry-run, no AWS apply)
+        run: python -m etl promote --from dev --to prod
+
+  terraform:
+    name: terraform fmt + validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+      - name: Init (no backend)
+        working-directory: terraform
+        run: terraform init -backend=false
+      - name: Format
+        working-directory: terraform
+        run: terraform fmt -check -recursive
+      - name: Validate
+        working-directory: terraform
+        run: terraform validate
+      # This job never deploys: fmt + validate only. Flags default off.

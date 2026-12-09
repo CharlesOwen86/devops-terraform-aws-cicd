@@ -1,0 +1,5 @@
+{"order_id":"o-good","customer_id":"c-1","sku":"WIDGET","qty":2,"unit_price":10.0,"ts":"2026-03-02T12:00:00Z","region":"us-east"}
+{"order_id":"o-zero","customer_id":"c-1","sku":"WIDGET","qty":0,"unit_price":10.0,"ts":"2026-03-02T12:01:00Z","region":"us-east"}
+{"order_id":"o-neg","customer_id":"c-1","sku":"WIDGET","qty":1,"unit_price":-3,"ts":"2026-03-02T12:02:00Z","region":"us-east"}
+{"customer_id":"c-1","sku":"WIDGET","qty":1,"unit_price":10.0,"ts":"2026-03-02T12:03:00Z","region":"us-east"}
+{"order_id":"o-bad-ts","customer_id":"c-1","sku":"WIDGET","qty":1,"unit_price":10.0,"ts":"not-a-date","region":"us-east"}

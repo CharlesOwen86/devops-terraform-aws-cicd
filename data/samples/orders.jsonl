@@ -1,0 +1,12 @@
+{"order_id":"o-001","customer_id":"c-1","sku":"WIDGET","qty":1,"unit_price":8.5,"ts":"2026-03-02T10:00:00Z","region":"us-east"}
+{"order_id":"o-002","customer_id":"c-2","sku":"GADGET","qty":2,"unit_price":9.75,"ts":"2026-03-02T10:05:00Z","region":"us-west"}
+{"order_id":"o-003","customer_id":"c-3","sku":"SPROCKET","qty":3,"unit_price":11.0,"ts":"2026-03-02T10:10:00Z","region":"eu-west"}
+{"order_id":"o-004","customer_id":"c-4","sku":"DOOHICKEY","qty":4,"unit_price":12.25,"ts":"2026-03-02T10:15:00Z","region":"us-east"}
+{"order_id":"o-005","customer_id":"c-5","sku":"WIDGET","qty":1,"unit_price":13.5,"ts":"2026-03-02T10:20:00Z","region":"us-west"}
+{"order_id":"o-006","customer_id":"c-1","sku":"GADGET","qty":2,"unit_price":14.75,"ts":"2026-03-02T10:25:00Z","region":"eu-west"}
+{"order_id":"o-007","customer_id":"c-2","sku":"SPROCKET","qty":3,"unit_price":8.5,"ts":"2026-03-02T10:30:00Z","region":"us-east"}
+{"order_id":"o-008","customer_id":"c-3","sku":"DOOHICKEY","qty":4,"unit_price":9.75,"ts":"2026-03-02T10:35:00Z","region":"us-west"}
+{"order_id":"o-009","customer_id":"c-4","sku":"WIDGET","qty":1,"unit_price":11.0,"ts":"2026-03-02T10:40:00Z","region":"eu-west"}
+{"order_id":"o-010","customer_id":"c-5","sku":"GADGET","qty":2,"unit_price":12.25,"ts":"2026-03-02T10:45:00Z","region":"us-east"}
+{"order_id":"o-011","customer_id":"c-1","sku":"SPROCKET","qty":0,"unit_price":13.5,"ts":"2026-03-02T10:50:00Z","region":"us-west"}
+{"customer_id":"c-2","sku":"DOOHICKEY","qty":4,"unit_price":14.75,"ts":"2026-03-02T10:55:00Z","region":"eu-west"}

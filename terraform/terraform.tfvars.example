@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars (gitignored). Never commit the filled-in file.
+#   copy terraform\terraform.tfvars.example terraform\terraform.tfvars
+#
+# Or use a workspace + env file:
+#   terraform workspace new dev
+#   terraform plan -var-file=envs/dev.tfvars
+# There is no `terraform apply` in CI.
+
+aws_region   = "us-east-1"
+project_name = "de-devops"
+environment  = "dev"
+bucket_name  = ""
+
+# Every billed AWS resource stays off until you flip a flag.
+enable_s3               = false
+enable_glue             = false
+enable_glue_crawler     = false
+enable_iam_deploy_role  = false
+enable_github_oidc      = false
+
+github_org  = ""
+github_repo = ""
+
+deploy_trusted_principals = []

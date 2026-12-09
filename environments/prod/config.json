@@ -1,0 +1,21 @@
+{
+  "environment": "prod",
+  "lake_root": "data/prod",
+  "raw_prefix": "raw/orders",
+  "curated_prefix": "curated/orders",
+  "artifacts_prefix": "artifacts/etl",
+  "min_rows": 3,
+  "max_reject_rate": 0.2,
+  "currency": "USD",
+  "required_columns": [
+    "order_id",
+    "sku",
+    "qty",
+    "unit_price",
+    "line_total",
+    "ts",
+    "dt",
+    "region",
+    "currency"
+  ]
+}

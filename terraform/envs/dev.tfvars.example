@@ -1,0 +1,17 @@
+# terraform workspace select dev
+# terraform plan -var-file=envs/dev.tfvars
+# Copy to envs/dev.tfvars (gitignored) only when you intend a real plan.
+
+aws_region   = "us-east-1"
+project_name = "de-devops"
+environment  = "dev"
+bucket_name  = ""
+
+enable_s3               = false
+enable_glue             = false
+enable_glue_crawler     = false
+enable_iam_deploy_role  = false
+enable_github_oidc      = false
+
+github_org  = ""
+github_repo = ""

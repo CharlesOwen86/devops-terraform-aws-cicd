@@ -1,0 +1,1 @@
+# Runtime is stdlib-only (json, pathlib, argparse). This file exists so CI/pip have a pin surface.
